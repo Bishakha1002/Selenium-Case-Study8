@@ -52,7 +52,7 @@ public class Alert_CaseStudy {
 
 		driver.findElement(By.xpath("//button[normalize-space()='Click for JS Prompt']")).click();
 		Alert alert3 = driver.switchTo().alert();
-		String text = "Devansh";
+		String text = "Bishakha";
 		alert3.sendKeys(text);
 
 		alert3.accept();
